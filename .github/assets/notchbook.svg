@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="spine" x2="0.25" y2="1">
+      <stop stop-color="#42adff"/><stop offset="1" stop-color="#0764ee"/>
+    </linearGradient>
+    <linearGradient id="page-left" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c1e6ff"/><stop offset=".5" stop-color="#65baff"/><stop offset="1" stop-color="#1283ff"/>
+    </linearGradient>
+    <linearGradient id="page-right" x1="0" y1="1" x2=".86" y2="0">
+      <stop stop-color="#197afa"/><stop offset=".6" stop-color="#41a9ff"/><stop offset="1" stop-color="#95d6ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#spine)" d="M1 12Q1 10 3 10C9 10 16 13 20 18C24 13 31 10 37 10Q39 10 39 12V31Q39 33 37 33C31 32 25 33 20 36C15 33 9 32 3 33Q1 33 1 31Z"/>
+  <path fill="#051a53" opacity=".72" d="M4 10Q15 11 20 18Q25 11 36 10V30Q26 29 20 35Q14 29 4 30Z"/>
+  <path fill="url(#page-left)" d="M19.35 33.9C16.2 30.1 11.9 28 6 27.6Q4.7 27.5 4.7 26V6Q4.7 4.3 6.3 4.5Q11 4.8 14.4 6.3V8.2Q14.4 11 17.4 11H19.35Z"/>
+  <path fill="url(#page-right)" d="M20.65 33.9C23.8 30.1 28.1 28 34 27.6Q35.3 27.5 35.3 26V6Q35.3 4.3 33.7 4.5Q29 4.8 25.6 6.3V8.2Q25.6 11 22.6 11H20.65Z"/>
+</svg>

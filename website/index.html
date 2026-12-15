@@ -521,7 +521,7 @@
     <nav class="row spread" aria-label="Main">
       <div class="brand row"><span class="app-icon"><svg aria-hidden="true"><use href="#mark"/></svg></span>NotchBook</div>
       <div class="links row">
-        <a class="github row" href="https://github.com/notchbook/notchbook" target="_blank" rel="noopener noreferrer" aria-label="NotchBook on GitHub, 0 stars">
+        <a class="github row" href="https://github.com/kuxala/NotchBook" target="_blank" rel="noopener noreferrer" aria-label="NotchBook on GitHub, 0 stars">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.8 11.8 0 0 0-3.73 23c.59.1.8-.26.8-.57v-2.2c-3.29.72-3.98-1.4-3.98-1.4-.54-1.36-1.31-1.73-1.31-1.73-1.07-.73.08-.72.08-.72 1.19.08 1.81 1.22 1.81 1.22 1.05 1.8 2.76 1.28 3.43.98.1-.76.41-1.28.75-1.57-2.62-.3-5.38-1.31-5.38-5.84 0-1.29.46-2.34 1.22-3.17-.12-.29-.53-1.5.12-3.13 0 0 .99-.32 3.25 1.21a11.3 11.3 0 0 1 5.92 0c2.25-1.53 3.24-1.21 3.24-1.21.65 1.63.24 2.84.12 3.13.76.83 1.22 1.88 1.22 3.17 0 4.54-2.77 5.53-5.4 5.83.43.37.81 1.09.81 2.2v3.23c0 .31.21.68.81.57A11.8 11.8 0 0 0 12 .5Z"/></svg>
           <span class="github-label">GitHub</span>
           <span class="stars row">
@@ -717,7 +717,7 @@
     </div>
     <div id="direct" role="tabpanel" aria-labelledby="direct-tab">
       <p>Open the disk image and drag NotchBook into Applications. Requires macOS 14 or later.</p>
-      <a class="primary row" href="https://github.com/notchbook/notchbook/releases/latest/download/NotchBook.dmg">
+      <a class="primary row" href="https://github.com/kuxala/NotchBook/releases/latest/download/NotchBook.dmg">
         <svg class="icon" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"/></svg> Download NotchBook.dmg
       </a>
       <p>If macOS blocks the app, verify the download first. This command clears all extended attributes, including the quarantine flag.</p>
@@ -729,10 +729,10 @@
     <div id="source" role="tabpanel" aria-labelledby="source-tab" hidden>
       <p>With Git and the Swift toolchain installed, run this in Terminal to clone and build NotchBook.</p>
       <div class="command row spread">
-        <code>git clone https://github.com/notchbook/notchbook &amp;&amp; cd notchbook &amp;&amp; ./scripts/build-app.sh</code>
+        <code>git clone https://github.com/kuxala/NotchBook &amp;&amp; cd NotchBook &amp;&amp; ./scripts/build-app.sh</code>
         <button class="copy row" aria-label="Copy build command"><svg class="icon"><use href="#copy"/></svg></button>
       </div>
-      <p>Open the app in the <strong>build</strong> folder when the script finishes.</p>
+      <p>When the build finishes, open <strong>ReadNotch.app</strong> in the <strong>build</strong> folder.</p>
     </div>
     <span role="status" class="sr-only"></span>
   </dialog>
@@ -744,7 +744,7 @@
     // The static count keeps the navigation usable offline or before the repository is public.
     async function updateStars() {
       try {
-        const response = await fetch('https://api.github.com/repos/notchbook/notchbook', {
+        const response = await fetch('https://api.github.com/repos/kuxala/NotchBook', {
           credentials: 'omit', referrerPolicy: 'no-referrer'
         });
         if (!response.ok) return;
