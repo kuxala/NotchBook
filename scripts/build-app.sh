@@ -2,7 +2,8 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-APP_NAME="ReadNotch"
+PRODUCT_BIN="ReadNotch"
+APP_NAME="NotchBook"
 BUILD_DIR="$ROOT_DIR/build"
 APP_BUNDLE="$BUILD_DIR/$APP_NAME.app"
 CONTENTS="$APP_BUNDLE/Contents"
@@ -12,7 +13,7 @@ echo "Building $APP_NAME (release)..."
 cd "$ROOT_DIR"
 swift build -c release ${SWIFT_EXTRA_FLAGS:-}
 
-BIN_PATH="$(swift build -c release ${SWIFT_EXTRA_FLAGS:-} --show-bin-path)/$APP_NAME"
+BIN_PATH="$(swift build -c release ${SWIFT_EXTRA_FLAGS:-} --show-bin-path)/$PRODUCT_BIN"
 rm -rf "$APP_BUNDLE"
 mkdir -p "$MACOS_DIR" "$CONTENTS/Resources"
 cp "$BIN_PATH" "$MACOS_DIR/$APP_NAME"
@@ -24,14 +25,16 @@ cat > "$CONTENTS/Info.plist" << 'EOF'
 <dict>
     <key>CFBundleDevelopmentRegion</key>
     <string>en</string>
+    <key>CFBundleDisplayName</key>
+    <string>NotchBook</string>
     <key>CFBundleExecutable</key>
-    <string>ReadNotch</string>
+    <string>NotchBook</string>
     <key>CFBundleIdentifier</key>
-    <string>dev.readnotch.app</string>
+    <string>dev.notchbook.app</string>
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>ReadNotch</string>
+    <string>NotchBook</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>

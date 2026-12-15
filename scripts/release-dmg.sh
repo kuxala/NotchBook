@@ -2,7 +2,7 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-APP_NAME="${APP_NAME:-ReadNotch}"
+APP_NAME="${APP_NAME:-NotchBook}"
 DMG_NAME="${DMG_NAME:-NotchBook.dmg}"
 BUILD_DIR="$ROOT_DIR/build"
 APP_BUNDLE="$BUILD_DIR/$APP_NAME.app"
