@@ -1,0 +1,9 @@
+.build/
+build/
+.git/
+.swiftpm/
+Sources/
+Tests/
+scripts/
+Package.swift
+README.md
