@@ -67,6 +67,9 @@
     .verb svg { position: absolute; width: 106%; left: -2%; bottom: -.076em; height: .205em; overflow: visible }
     header p { margin-top: min(1.48dvh,16px); font-size: clamp(15px, min(1.4vw, 1.97dvh), 21px); line-height: 1.4; letter-spacing: -.021em; color: #a4a6ac }
     footer { color: #989ca5; font-size: 13px; letter-spacing: -.008em; padding: 0 4px; gap: 12px }
+    .legal { gap: 16px; flex: none }
+    .legal a { padding: 8px 0; transition: color .18s }
+    .legal a:hover { color: #f6f7f8 }
     .specs { gap: 10px }
     .specs b { color: #656972; font-weight: 500 }
     .copy { position: relative; gap: 10px; border-radius: 6px; color: #a3a7af; transition: color .18s }
@@ -416,6 +419,11 @@
       .source { line-height: 1.54cqw }
       .terminal { top: 36% }
     }
+    @media (min-width: 768px) and (max-width: 920px), (min-width: 768px) and (max-height: 650px) {
+      footer, .hook { font-size: min(11px, 2dvh) }
+      footer, .specs, .hook { gap: 5px }
+      .legal { gap: 10px }
+    }
     @media (max-width: 767px) {
       .page { display: flex; flex-direction: column; width: min(93vw,580px); min-height: 100dvh; height: auto; padding-top: 14px }
       nav { width: 100%; padding: 0 4px }
@@ -464,6 +472,7 @@
       footer { flex-direction: column; padding: 22px 0 26px; gap: 6px }
       .specs { gap: 1.25vw; font-size: clamp(10px,2.85vw,13px) }
       .hook { font-size: 12px }
+      .legal { order: 1; gap: 22px }
       dialog { padding: 22px 18px }
       h2 { font-size: 19px }
     }
@@ -696,6 +705,10 @@
     </main>
     <footer class="row spread">
       <div class="specs row">Free &amp; Open Source <b>·</b> Native Swift <b>·</b> 1.6 MB <b>·</b> macOS 14+</div>
+      <div class="legal row">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
       <button class="hook copy row" title="Copy agent start hook" aria-label="Copy local agent start command">
         <svg class="icon prompt"><use href="#prompt"/></svg>
         <code>curl -s 127.0.0.1:47891/agent/start</code>

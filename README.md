@@ -11,12 +11,13 @@
 </p>
 
 <p align="center">
-  <a href="https://notchbook-five.vercel.app/"><strong>Try the interactive demo</strong></a>
-  &nbsp; · &nbsp; <a href="#build-and-run">Build for macOS</a>
+  <a href="https://getnotchbook.vercel.app/"><strong>Try the interactive demo</strong></a>
+  &nbsp; · &nbsp; <a href="https://github.com/kuxala/NotchBook/releases/latest/download/NotchBook.dmg">Download for macOS</a>
+  &nbsp; · &nbsp; <a href="#build-and-run">Build from source</a>
   &nbsp; · &nbsp; <a href="#connect-your-agent">Connect your agent</a>
 </p>
 
-[![Interactive preview of NotchBook highlighting a passage from Dune above a code editor and an agent running tests](.github/assets/desktop.png)](https://notchbook-five.vercel.app/)
+[![Interactive preview of NotchBook highlighting a passage from Dune above a code editor and an agent running tests](.github/assets/desktop.png)](https://getnotchbook.vercel.app/)
 
 You ask your agent to fix a test. Your hand goes straight for a new tab. What if your book was already open?
 
@@ -30,10 +31,10 @@ You’ll need **macOS 14 or later**, Git, and a Swift 6 toolchain.
 git clone https://github.com/kuxala/NotchBook.git
 cd NotchBook
 ./scripts/build-app.sh
-open build/ReadNotch.app
+open build/NotchBook.app
 ```
 
-The app bundle still uses the name `ReadNotch.app`. Look for the book icon in the menu bar. Open **Library & Settings** and click **Test Agent Trigger** to try the built-in *Meditations* sample. Click **Stop Test Agent** to watch the reader fold away.
+Or download [NotchBook.dmg](https://github.com/kuxala/NotchBook/releases/latest/download/NotchBook.dmg), drag **NotchBook** into Applications, and run `xattr -cr /Applications/NotchBook.app` once if Gatekeeper prompts. Look for the book icon in the menu bar. Open **Library & Settings** and click **Test Agent Trigger** to try the built-in *Meditations* sample. Click **Stop Test Agent** to watch the reader fold away.
 
 On an external monitor, use **Notch Display** to choose a screen or follow the pointer. The reader sits at the top center even without a physical notch.
 
