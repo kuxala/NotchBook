@@ -5,7 +5,7 @@
 <h1 align="center">NotchBook</h1>
 
 <p align="center">
-  <strong>Read while your AI agent runs.</strong><br>
+  <strong>Read while your agent works.</strong><br>
   A native macOS reader that opens in the notch when your agent starts<br>
   and saves your place when the work is done.
 </p>
@@ -17,7 +17,7 @@
   &nbsp; · &nbsp; <a href="#connect-your-agent">Connect your agent</a>
 </p>
 
-[![Interactive preview of NotchBook highlighting a passage from Dune above a code editor and an agent running tests](.github/assets/desktop.png)](https://getnotchbook.vercel.app/)
+[![NotchBook playing The Art of War below the MacBook notch, with reading progress and elapsed agent time](.github/assets/desktop.png)](https://getnotchbook.vercel.app/)
 
 You ask your agent to fix a test. Your hand goes straight for a new tab. What if your book was already open?
 
